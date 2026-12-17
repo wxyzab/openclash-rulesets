@@ -1,0 +1,79 @@
+# 日本流媒体规则集
+# TVer、ABEMA、NHK、U-NEXT 来自 MetaCubeX 的 GEOSITE 域名清单
+# https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo/geosite
+# Prime Video 视频域名来自 blackmatrix7 与 betaxab
+# https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/PrimeVideo
+# https://github.com/betaxab/stream-ruleset/blob/main/allinone.list
+payload:
+  # TVer
+  - 'DOMAIN-SUFFIX,dogatch.jp'
+  - 'DOMAIN-SUFFIX,gorin.jp'
+  - 'DOMAIN-SUFFIX,screens-lab.jp'
+  - 'DOMAIN-SUFFIX,tver.jp'
+  - 'DOMAIN-SUFFIX,tver.co.jp'
+
+  # ABEMA
+  - 'DOMAIN,abematv.akamaized.net'
+  - 'DOMAIN,ds-linear-abematv.akamaized.net'
+  - 'DOMAIN,ds-vod-abematv.akamaized.net'
+  - 'DOMAIN,linear-abematv.akamaized.net'
+  - 'DOMAIN,vod-abematv.akamaized.net'
+  - 'DOMAIN-SUFFIX,amebaowndme.com'
+  - 'DOMAIN-SUFFIX,ameblo.jp'
+  - 'DOMAIN-SUFFIX,abema-tv.com'
+  - 'DOMAIN-SUFFIX,winticket.jp'
+  - 'DOMAIN-SUFFIX,adx.promo'
+  - 'DOMAIN-SUFFIX,ameba.jp'
+  - 'DOMAIN-SUFFIX,abema.tv'
+  - 'DOMAIN-SUFFIX,amebame.com'
+  - 'DOMAIN-SUFFIX,abema.io'
+  - 'DOMAIN-SUFFIX,amebaownd.com'
+  - 'DOMAIN-SUFFIX,bucketeer.jp'
+  - 'DOMAIN-SUFFIX,dokusho-ojikan.jp'
+  - 'DOMAIN-SUFFIX,hayabusa.dev'
+  - 'DOMAIN-SUFFIX,hayabusa.io'
+  - 'DOMAIN-SUFFIX,hayabusa.media'
+  - 'DOMAIN-SUFFIX,abematv.co.jp'
+
+  # NHK
+  - 'DOMAIN-SUFFIX,nhk'
+  - 'DOMAIN-SUFFIX,nhk.jp'
+  - 'DOMAIN-SUFFIX,nhkworld.jp'
+  - 'DOMAIN-SUFFIX,nhk.or.jp'
+
+  # U-NEXT
+  - 'DOMAIN-SUFFIX,nxtv.jp'
+  - 'DOMAIN-SUFFIX,unext-info.jp'
+  - 'DOMAIN-SUFFIX,unext.jp'
+  - 'DOMAIN-SUFFIX,unext.co.jp'
+
+  # Hulu Japan
+  - 'DOMAIN-SUFFIX,hulu.jp'
+  - 'DOMAIN-SUFFIX,hulu-japan.jp'
+  - 'DOMAIN-SUFFIX,happyon.jp'
+  - 'DOMAIN-SUFFIX,hjholdings.jp'
+  - 'DOMAIN-SUFFIX,prod.hjholdings.tv'
+  - 'DOMAIN-SUFFIX,streaks.jp'
+  - 'DOMAIN-SUFFIX,yb.uncn.jp'
+
+  # TV Tokyo
+  - 'DOMAIN-SUFFIX,tv-tokyo.co.jp'
+
+  # Prime Video
+  - 'DOMAIN,atv-ps.amazon.com'
+  - 'DOMAIN,avodmp4s3ww-a.akamaihd.net'
+  - 'DOMAIN,d1v5ir2lpwr8os.cloudfront.net'
+  - 'DOMAIN,d22qjgkvxw22r6.cloudfront.net'
+  - 'DOMAIN,d25xi40x97liuc.cloudfront.net'
+  - 'DOMAIN,d27xxe7juh1us6.cloudfront.net'
+  - 'DOMAIN,dmqdd6hw24ucf.cloudfront.net'
+  - 'DOMAIN-SUFFIX,aiv-cdn.net'
+  - 'DOMAIN-SUFFIX,aiv-delivery.net'
+  - 'DOMAIN-SUFFIX,amazonvideo.com'
+  - 'DOMAIN-SUFFIX,primevideo.com'
+  - 'DOMAIN-SUFFIX,pv-cdn.net'
+  - 'DOMAIN-KEYWORD,avoddashs'
+  - 'DOMAIN,atv-ps-fe.amazon.co.jp'
+  - 'DOMAIN,atv-ps-fe.amazon.com'
+  - 'DOMAIN,atv-ext-fe.amazon.com'
+  - 'DOMAIN,video.a2z.com'
